@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content {
+    height: 500px;
+    display: flex;
+    margin-top: 50px;
+
+}
+
+.con1 {
+
+    text-align: start;
+    padding: 7em;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.con1 button {
+    width: 150px;
+}
+
+.con1 h1 {
+    color: blanchedalmond;
+
+}
+
+.con1 span {
+    color: rgb(166, 138, 100);
+}
+
+.con1 p {
+    color: rgba(251, 234, 213, 0.896);
+}
+
+.con2 img {
+    width: 450px;
+    border-radius: 30%;
+}
+
+.content2 {
+    width: 100%;
+    height: 300px;
+    background-color: silver;
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+    justify-self: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.CON3 {
+    text-align: center;
+    padding: 7em;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.content3 {
+    background-color: silver;
+}
+
+.con4 img {
+    width: 900px;
+    height: 600px;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+
+}
+
+.content4 {
+    width: 100%;
+    height: 500px;
+    background-color: silver;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    text-align: start;
+    padding: 100px;
+
+}
+
+.con6 {
+    width: 100%;
+    height: 500px;
+    background-color: silver;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    text-align: end;
+    flex-direction: column;
+    margin-left: 363px;
+}
+
+.con6 video {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin: auto;
+
+}
